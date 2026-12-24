@@ -1,0 +1,6 @@
+{
+  "appId": "uz.mrdevice.minizumma",
+  "appName": "Mini Zumma",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
